@@ -10,7 +10,7 @@
   "conceptId": "99731",
   "contentBadgeType": 1,
   "contentId": "UP9000-PPSA99731_00-PHAZONPRIME00001",
-  "contentVersion": "00.001.036",
+  "contentVersion": "00.001.041",
   "gameIntent": {
     "permittedIntents": [
       {
@@ -22,10 +22,10 @@
     "flexibleMemorySize": 1073741824
   },
   "localizedParameters": {
-    "defaultLanguage": "de-DE",
     "de-DE": {
       "titleName": "PhazonPrime"
     },
+    "defaultLanguage": "de-DE",
     "en-US": {
       "titleName": "PhazonPrime"
     }
